@@ -1,0 +1,2 @@
+    Agent,Time,Method,Resource,Version,Status
+    const logEntry = `"${agent}","${time}","${method}","${resource}","${version}","${status}"\n`;
